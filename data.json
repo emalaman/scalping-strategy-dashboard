@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:01:59.195Z",
+  "generatedAt": "2026-12-25T23:50:55.012Z",
   "totalCount": 100,
   "filters": {
     "minSpread": 0.015,
@@ -19,28 +19,28 @@
       "underpricedSide": "YES",
       "underpricedPrice": 0.2275,
       "signal": "STRONG_BUY",
-      "volume": 15738803.562109,
-      "liquidity": 649712.257034899,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "volume": 15739180.818075,
+      "liquidity": 731941.854679147,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744989,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885"
     },
     {
       "id": "561261",
       "question": "Will Jon Ossoff win the 2028 US Presidential Election?",
       "category": "Elections",
-      "yes": 0.1505,
-      "no": 0.8495,
-      "yesSpread": 0.34950000000000003,
-      "noSpread": 0.34950000000000003,
-      "maxSpread": 0.34950000000000003,
+      "yes": 0.1515,
+      "no": 0.8485,
+      "yesSpread": 0.34850000000000003,
+      "noSpread": 0.34850000000000003,
+      "maxSpread": 0.34850000000000003,
       "underpricedSide": "YES",
-      "underpricedPrice": 0.1505,
+      "underpricedPrice": 0.1515,
       "signal": "STRONG_BUY",
-      "volume": 7567924.889398,
-      "liquidity": 318026.142713465,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "volume": 7568231.132026,
+      "liquidity": 247064.553866637,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-jon-ossoff-win-the-2028-us-presidential-election"
     },
     {
@@ -55,10 +55,10 @@
       "underpricedSide": "YES",
       "underpricedPrice": 0.1345,
       "signal": "STRONG_BUY",
-      "volume": 29654790.946878,
-      "liquidity": 596778.208912316,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "volume": 29654823.886878,
+      "liquidity": 647209.418992316,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744989,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568"
     },
     {
@@ -73,10 +73,10 @@
       "underpricedSide": "YES",
       "underpricedPrice": 0.0945,
       "signal": "STRONG_BUY",
-      "volume": 14439001.074678,
-      "liquidity": 469769.676181005,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "volume": 14439006.064678,
+      "liquidity": 483788.0238,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-marco-rubio-win-the-2028-us-presidential-election"
     },
     {
@@ -91,29 +91,11 @@
       "underpricedSide": "YES",
       "underpricedPrice": 0.0885,
       "signal": "STRONG_BUY",
-      "volume": 13346873.018754,
-      "liquidity": 517139.692704314,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "volume": 13347878.858754,
+      "liquidity": 535324.761524314,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744989,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-pete-buttigieg-win-the-2028-democratic-presidential-nomination-687"
-    },
-    {
-      "id": "561229",
-      "question": "Will JD Vance win the 2028 US Presidential Election?",
-      "category": "Elections",
-      "yes": 0.0795,
-      "no": 0.9205,
-      "yesSpread": 0.4205,
-      "noSpread": 0.4205,
-      "maxSpread": 0.4205,
-      "underpricedSide": "YES",
-      "underpricedPrice": 0.0795,
-      "signal": "STRONG_BUY",
-      "volume": 20331602.424167,
-      "liquidity": 962544.126407191,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
-      "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-jd-vance-win-the-2028-us-presidential-election"
     },
     {
       "id": "561230",
@@ -128,10 +110,28 @@
       "underpricedPrice": 0.0725,
       "signal": "STRONG_BUY",
       "volume": 19711367.601855,
-      "liquidity": 475552.72039,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 497797.77348,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-gavin-newsom-win-the-2028-us-presidential-election"
+    },
+    {
+      "id": "561229",
+      "question": "Will JD Vance win the 2028 US Presidential Election?",
+      "category": "Elections",
+      "yes": 0.071,
+      "no": 0.929,
+      "yesSpread": 0.429,
+      "noSpread": 0.42900000000000005,
+      "maxSpread": 0.42900000000000005,
+      "underpricedSide": "YES",
+      "underpricedPrice": 0.071,
+      "signal": "STRONG_BUY",
+      "volume": 20371491.796494,
+      "liquidity": 925302.749375268,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
+      "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-jd-vance-win-the-2028-us-presidential-election"
     },
     {
       "id": "559658",
@@ -145,46 +145,46 @@
       "underpricedSide": "YES",
       "underpricedPrice": 0.0595,
       "signal": "STRONG_BUY",
-      "volume": 15811577.646506,
-      "liquidity": 339266.953890119,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "volume": 15812129.646506,
+      "liquidity": 351831.817880119,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744989,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-kamala-harris-win-the-2028-democratic-presidential-nomination-641"
     },
     {
       "id": "559655",
       "question": "Will Josh Shapiro win the 2028 Democratic presidential nomination?",
       "category": "Elections",
-      "yes": 0.0545,
-      "no": 0.9455,
-      "yesSpread": 0.4455,
-      "noSpread": 0.4455,
-      "maxSpread": 0.4455,
+      "yes": 0.054,
+      "no": 0.946,
+      "yesSpread": 0.446,
+      "noSpread": 0.44599999999999995,
+      "maxSpread": 0.446,
       "underpricedSide": "YES",
-      "underpricedPrice": 0.0545,
+      "underpricedPrice": 0.054,
       "signal": "STRONG_BUY",
-      "volume": 11997775.370762,
-      "liquidity": 333397.29521,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "volume": 11998212.820762,
+      "liquidity": 340560.50484,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744989,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-josh-shapiro-win-the-2028-democratic-presidential-nomination-977"
     },
     {
       "id": "559706",
       "question": "Will Abdul El-Sayed win the 2028 Democratic presidential nomination?",
       "category": "Elections",
-      "yes": 0.0545,
-      "no": 0.9455,
-      "yesSpread": 0.4455,
-      "noSpread": 0.4455,
-      "maxSpread": 0.4455,
+      "yes": 0.0535,
+      "no": 0.9465,
+      "yesSpread": 0.4465,
+      "noSpread": 0.4465,
+      "maxSpread": 0.4465,
       "underpricedSide": "YES",
-      "underpricedPrice": 0.0545,
+      "underpricedPrice": 0.0535,
       "signal": "STRONG_BUY",
-      "volume": 3517710.309113,
-      "liquidity": 179557.99931003,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 58939080806,
+      "volume": 3518015.309113,
+      "liquidity": 305451.05063003,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 58925344988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-abdul-el-sayed-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -200,9 +200,9 @@
       "underpricedPrice": 0.0495,
       "signal": "STRONG_BUY",
       "volume": 13611236.603906,
-      "liquidity": 385119.605637127,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 380787.416477127,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-ron-desantis-win-the-2028-us-presidential-election"
     },
     {
@@ -217,10 +217,10 @@
       "underpricedSide": "YES",
       "underpricedPrice": 0.0475,
       "signal": "STRONG_BUY",
-      "volume": 9158267.497726,
-      "liquidity": 516740.503029042,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "volume": 9158667.497726,
+      "liquidity": 517710.613389042,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-pete-buttigieg-win-the-2028-us-presidential-election"
     },
     {
@@ -235,10 +235,10 @@
       "underpricedSide": "YES",
       "underpricedPrice": 0.0415,
       "signal": "STRONG_BUY",
-      "volume": 35336564.152534,
-      "liquidity": 312718.392562916,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "volume": 35336866.962534,
+      "liquidity": 312193.639622916,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914"
     },
     {
@@ -254,9 +254,9 @@
       "underpricedPrice": 0.0395,
       "signal": "STRONG_BUY",
       "volume": 13975853.030102,
-      "liquidity": 517814.737148122,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 534556.005188122,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744989,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-andy-beshear-win-the-2028-democratic-presidential-nomination-832"
     },
     {
@@ -271,29 +271,11 @@
       "underpricedSide": "YES",
       "underpricedPrice": 0.037,
       "signal": "STRONG_BUY",
-      "volume": 16500824.301425,
-      "liquidity": 232648.168617016,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "volume": 16500830.521425,
+      "liquidity": 236542.999437016,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-jb-pritzker-win-the-2028-democratic-presidential-nomination-288"
-    },
-    {
-      "id": "561239",
-      "question": "Will Kamala Harris win the 2028 US Presidential Election?",
-      "category": "Elections",
-      "yes": 0.0345,
-      "no": 0.9655,
-      "yesSpread": 0.4655,
-      "noSpread": 0.4655,
-      "maxSpread": 0.4655,
-      "underpricedSide": "YES",
-      "underpricedPrice": 0.0345,
-      "signal": "STRONG_BUY",
-      "volume": 10360242.033355,
-      "liquidity": 318936.37124,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
-      "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-kamala-harris-win-the-2028-us-presidential-election"
     },
     {
       "id": "561233",
@@ -308,9 +290,9 @@
       "underpricedPrice": 0.0305,
       "signal": "STRONG_BUY",
       "volume": 8490454.003675,
-      "liquidity": 529298.489637,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 530817.647337,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-josh-shapiro-win-the-2028-us-presidential-election"
     },
     {
@@ -326,9 +308,9 @@
       "underpricedPrice": 0.0295,
       "signal": "STRONG_BUY",
       "volume": 18615367.228608,
-      "liquidity": 299736.49549324,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 301489.56762324,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-mark-kelly-win-the-2028-democratic-presidential-nomination-479"
     },
     {
@@ -344,10 +326,28 @@
       "underpricedPrice": 0.0295,
       "signal": "STRONG_BUY",
       "volume": 13775106.199671,
-      "liquidity": 421527.013017009,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 414418.666437009,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-jb-pritzker-win-the-2028-us-presidential-election"
+    },
+    {
+      "id": "561239",
+      "question": "Will Kamala Harris win the 2028 US Presidential Election?",
+      "category": "Elections",
+      "yes": 0.029,
+      "no": 0.971,
+      "yesSpread": 0.471,
+      "noSpread": 0.471,
+      "maxSpread": 0.471,
+      "underpricedSide": "YES",
+      "underpricedPrice": 0.029,
+      "signal": "STRONG_BUY",
+      "volume": 10378822.975207,
+      "liquidity": 267835.3655,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
+      "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-kamala-harris-win-the-2028-us-presidential-election"
     },
     {
       "id": "559694",
@@ -362,9 +362,9 @@
       "underpricedPrice": 0.0245,
       "signal": "STRONG_BUY",
       "volume": 12553006.374934,
-      "liquidity": 477750.397592017,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 475762.056962017,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-ro-khanna-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -380,9 +380,9 @@
       "underpricedPrice": 0.0235,
       "signal": "STRONG_BUY",
       "volume": 9067579.063226,
-      "liquidity": 181567.473441914,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 185207.595571914,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-thomas-massie-win-the-2028-us-presidential-election"
     },
     {
@@ -398,9 +398,9 @@
       "underpricedPrice": 0.023,
       "signal": "STRONG_BUY",
       "volume": 19109079.751206,
-      "liquidity": 298495.41219,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 297644.52947,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744989,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-wes-moore-win-the-2028-democratic-presidential-nomination-714"
     },
     {
@@ -416,27 +416,27 @@
       "underpricedPrice": 0.0165,
       "signal": "STRONG_BUY",
       "volume": 19719836.601634,
-      "liquidity": 419923.46541,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 422796.87107,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-andy-beshear-win-the-2028-us-presidential-election"
     },
     {
       "id": "559699",
       "question": "Will Elissa Slotkin win the 2028 Democratic presidential nomination?",
       "category": "Elections",
-      "yes": 0.014,
-      "no": 0.986,
-      "yesSpread": 0.486,
-      "noSpread": 0.486,
-      "maxSpread": 0.486,
+      "yes": 0.0145,
+      "no": 0.9855,
+      "yesSpread": 0.4855,
+      "noSpread": 0.48550000000000004,
+      "maxSpread": 0.48550000000000004,
       "underpricedSide": "YES",
-      "underpricedPrice": 0.014,
+      "underpricedPrice": 0.0145,
       "signal": "STRONG_BUY",
       "volume": 3758111.732658,
-      "liquidity": 413563.962014049,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 414215.330654049,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-elissa-slotkin-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -452,9 +452,9 @@
       "underpricedPrice": 0.0135,
       "signal": "STRONG_BUY",
       "volume": 15341525.284997,
-      "liquidity": 565443.388650079,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 569125.086280079,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-rahm-emanuel-win-the-2028-democratic-presidential-nomination-299"
     },
     {
@@ -470,9 +470,9 @@
       "underpricedPrice": 0.0135,
       "signal": "STRONG_BUY",
       "volume": 10794912.068371,
-      "liquidity": 234831.348545158,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 238324.997185158,
+      "updatedAt": "2026-12-25T23:44:05.150656Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-ro-khanna-win-the-2028-us-presidential-election"
     },
     {
@@ -488,9 +488,9 @@
       "underpricedPrice": 0.0125,
       "signal": "STRONG_BUY",
       "volume": 14867633.717505,
-      "liquidity": 391589.736712008,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 393547.862412008,
+      "updatedAt": "2026-12-25T23:44:05.150656Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-tucker-carlson-win-the-2028-us-presidential-election"
     },
     {
@@ -506,9 +506,9 @@
       "underpricedPrice": 0.0115,
       "signal": "STRONG_BUY",
       "volume": 13152475.209677,
-      "liquidity": 292539.674304024,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 294628.490554024,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-wes-moore-win-the-2028-us-presidential-election"
     },
     {
@@ -524,9 +524,9 @@
       "underpricedPrice": 0.0115,
       "signal": "STRONG_BUY",
       "volume": 11433983.659932,
-      "liquidity": 815362.634507036,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 801969.261967036,
+      "updatedAt": "2026-12-25T23:44:05.150656Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-donald-trump-win-the-2028-us-presidential-election"
     },
     {
@@ -541,10 +541,10 @@
       "underpricedSide": "YES",
       "underpricedPrice": 0.0115,
       "signal": "STRONG_BUY",
-      "volume": 8754817.589687,
-      "liquidity": 204854.922092731,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "volume": 8757317.589687,
+      "liquidity": 221178.195152731,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-dwayne-the-rock-johnson-win-the-2028-us-presidential-election"
     },
     {
@@ -560,9 +560,9 @@
       "underpricedPrice": 0.0105,
       "signal": "STRONG_BUY",
       "volume": 27276109.729907,
-      "liquidity": 195745.942294064,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 209895.012584064,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-corey-booker-win-the-2028-democratic-presidential-nomination-125"
     },
     {
@@ -578,9 +578,9 @@
       "underpricedPrice": 0.0105,
       "signal": "STRONG_BUY",
       "volume": 12685418.662807,
-      "liquidity": 633281.966780615,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 641741.381900615,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-dwayne-the-rock-johnson-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -595,11 +595,29 @@
       "underpricedSide": "YES",
       "underpricedPrice": 0.0105,
       "signal": "STRONG_BUY",
-      "volume": 12180100.983563,
-      "liquidity": 702101.381780008,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "volume": 12181100.983563,
+      "liquidity": 716204.824380008,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-james-talarico-win-the-2028-democratic-presidential-nomination"
+    },
+    {
+      "id": "559653",
+      "question": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
+      "category": "Elections",
+      "yes": 0.01,
+      "no": 0.99,
+      "yesSpread": 0.49,
+      "noSpread": 0.49,
+      "maxSpread": 0.49,
+      "underpricedSide": "YES",
+      "underpricedPrice": 0.01,
+      "signal": "STRONG_BUY",
+      "volume": 17664051.45739,
+      "liquidity": 454020.736493018,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744989,
+      "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-alexandria-ocasio-cortez-win-the-2028-democratic-presidential-nomination-653"
     },
     {
       "id": "559684",
@@ -614,28 +632,10 @@
       "underpricedPrice": 0.01,
       "signal": "STRONG_BUY",
       "volume": 51294043.852012,
-      "liquidity": 213713.870275038,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 212037.460235038,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-chelsea-clinton-win-the-2028-democratic-presidential-nomination"
-    },
-    {
-      "id": "559653",
-      "question": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
-      "category": "Elections",
-      "yes": 0.0095,
-      "no": 0.9905,
-      "yesSpread": 0.4905,
-      "noSpread": 0.49050000000000005,
-      "maxSpread": 0.49050000000000005,
-      "underpricedSide": "YES",
-      "underpricedPrice": 0.0095,
-      "signal": "STRONG_BUY",
-      "volume": 17664051.45739,
-      "liquidity": 452266.750853018,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
-      "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-alexandria-ocasio-cortez-win-the-2028-democratic-presidential-nomination-653"
     },
     {
       "id": "559703",
@@ -650,9 +650,9 @@
       "underpricedPrice": 0.008,
       "signal": "STRONG_BUY",
       "volume": 4012922.585366,
-      "liquidity": 396912.436907004,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 397067.174027004,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-chris-van-hollen-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -668,9 +668,9 @@
       "underpricedPrice": 0.0075,
       "signal": "STRONG_BUY",
       "volume": 27102551.104272,
-      "liquidity": 656393.513749,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 661859.915869,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-michelle-obama-win-the-2028-democratic-presidential-nomination-777"
     },
     {
@@ -686,9 +686,9 @@
       "underpricedPrice": 0.0075,
       "signal": "STRONG_BUY",
       "volume": 9352021.600707,
-      "liquidity": 409864.383548021,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 408345.231308021,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-james-talarico-win-the-2028-us-presidential-election"
     },
     {
@@ -704,28 +704,10 @@
       "underpricedPrice": 0.006,
       "signal": "STRONG_BUY",
       "volume": 9235468.354586,
-      "liquidity": 206435.706553,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 209371.140143,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-ivanka-trump-win-the-2028-us-presidential-election"
-    },
-    {
-      "id": "560317",
-      "question": "Putin out as President of Russia by December 31, 2026?",
-      "category": "Geopolitics",
-      "yes": 0.0055,
-      "no": 0.9945,
-      "yesSpread": 0.4945,
-      "noSpread": 0.49450000000000005,
-      "maxSpread": 0.49450000000000005,
-      "underpricedSide": "YES",
-      "underpricedPrice": 0.0055,
-      "signal": "STRONG_BUY",
-      "volume": 30610541.80674,
-      "liquidity": 244252.531801004,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 532680806,
-      "marketUrl": "https://polymarket.com/event/putin-out-before-2027/putin-out-before-2027-346"
     },
     {
       "id": "561238",
@@ -740,9 +722,9 @@
       "underpricedPrice": 0.0055,
       "signal": "STRONG_BUY",
       "volume": 29351494.402081,
-      "liquidity": 316332.933881,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 318846.817881,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-glenn-youngkin-win-the-2028-us-presidential-election"
     },
     {
@@ -758,9 +740,9 @@
       "underpricedPrice": 0.005,
       "signal": "STRONG_BUY",
       "volume": 25072289.269108,
-      "liquidity": 394317.807771,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 391158.468511,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-jon-stewart-win-the-2028-democratic-presidential-nomination-518"
     },
     {
@@ -776,9 +758,9 @@
       "underpricedPrice": 0.0045,
       "signal": "STRONG_BUY",
       "volume": 12452747.400208,
-      "liquidity": 239244.644916012,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 238698.039576012,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744989,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-gretchen-whitmer-win-the-2028-democratic-presidential-nomination-676"
     },
     {
@@ -794,9 +776,9 @@
       "underpricedPrice": 0.0045,
       "signal": "STRONG_BUY",
       "volume": 24154416.971466,
-      "liquidity": 758673.396243007,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 763935.806563007,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744989,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-mark-cuban-win-the-2028-democratic-presidential-nomination-329"
     },
     {
@@ -812,9 +794,9 @@
       "underpricedPrice": 0.0045,
       "signal": "STRONG_BUY",
       "volume": 53278880.631533,
-      "liquidity": 207213.279742005,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 211473.361022005,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879"
     },
     {
@@ -829,10 +811,10 @@
       "underpricedSide": "YES",
       "underpricedPrice": 0.0045,
       "signal": "STRONG_BUY",
-      "volume": 15518829.705026,
-      "liquidity": 486683.81562,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "volume": 15518834.705026,
+      "liquidity": 475124.22077,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-alexandria-ocasio-cortez-win-the-2028-us-presidential-election"
     },
     {
@@ -848,9 +830,9 @@
       "underpricedPrice": 0.0035,
       "signal": "STRONG_BUY",
       "volume": 9743481.187867,
-      "liquidity": 770898.943763081,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 776593.967463081,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-ruben-gallego-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -866,9 +848,9 @@
       "underpricedPrice": 0.0035,
       "signal": "STRONG_BUY",
       "volume": 2762633.561112,
-      "liquidity": 525237.478083005,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 58939080806,
+      "liquidity": 529274.481083005,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 58925344988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-shawn-fain-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -884,9 +866,9 @@
       "underpricedPrice": 0.0035,
       "signal": "STRONG_BUY",
       "volume": 815451.187582,
-      "liquidity": 589414.832260002,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 58939080806,
+      "liquidity": 588344.203260002,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 58925344988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-sara-nelson-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -902,9 +884,9 @@
       "underpricedPrice": 0.0035,
       "signal": "STRONG_BUY",
       "volume": 20265842.155671,
-      "liquidity": 792198.44951,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 795975.08575,
+      "updatedAt": "2026-12-25T23:42:05.243933Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-michelle-obama-win-the-2028-us-presidential-election"
     },
     {
@@ -920,9 +902,9 @@
       "underpricedPrice": 0.003,
       "signal": "STRONG_BUY",
       "volume": 14390773.295697,
-      "liquidity": 348317.9417,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 350291.11594,
+      "updatedAt": "2026-12-25T23:44:05.150656Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-donald-trump-jr-win-the-2028-us-presidential-election"
     },
     {
@@ -938,9 +920,9 @@
       "underpricedPrice": 0.0025,
       "signal": "STRONG_BUY",
       "volume": 36289488.895548,
-      "liquidity": 1337936.726754,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1340100.676754,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-gina-raimondo-win-the-2028-democratic-presidential-nomination-676"
     },
     {
@@ -956,10 +938,28 @@
       "underpricedPrice": 0.0025,
       "signal": "STRONG_BUY",
       "volume": 33020511.060063,
-      "liquidity": 1065543.977087,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1072302.419087,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-roy-cooper-win-the-2028-democratic-presidential-nomination-286"
+    },
+    {
+      "id": "560317",
+      "question": "Putin out as President of Russia by December 31, 2026?",
+      "category": "Geopolitics",
+      "yes": 0.0025,
+      "no": 0.9975,
+      "yesSpread": 0.4975,
+      "noSpread": 0.49750000000000005,
+      "maxSpread": 0.49750000000000005,
+      "underpricedSide": "YES",
+      "underpricedPrice": 0.0025,
+      "signal": "STRONG_BUY",
+      "volume": 30625349.254073,
+      "liquidity": 293401.499106004,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 518944988,
+      "marketUrl": "https://polymarket.com/event/putin-out-before-2027/putin-out-before-2027-346"
     },
     {
       "id": "561236",
@@ -974,9 +974,9 @@
       "underpricedPrice": 0.0025,
       "signal": "STRONG_BUY",
       "volume": 16079201.451149,
-      "liquidity": 259575.442228,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 262342.289278,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-gretchen-whitmer-win-the-2028-us-presidential-election"
     },
     {
@@ -992,9 +992,9 @@
       "underpricedPrice": 0.0025,
       "signal": "STRONG_BUY",
       "volume": 28617355.843321,
-      "liquidity": 1200239.533393002,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1203223.990073002,
+      "updatedAt": "2026-12-25T23:44:05.150656Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-elon-musk-win-the-2028-us-presidential-election"
     },
     {
@@ -1010,9 +1010,9 @@
       "underpricedPrice": 0.0025,
       "signal": "STRONG_BUY",
       "volume": 11990413.227537,
-      "liquidity": 384792.871946,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 385228.703326,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-jamie-dimon-win-the-2028-us-presidential-election"
     },
     {
@@ -1028,9 +1028,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 19427770.352037,
-      "liquidity": 509321.238549,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 532680807,
+      "liquidity": 461017.698029,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 518944989,
       "marketUrl": "https://polymarket.com/event/xi-jinping-out-before-2027/xi-jinping-out-before-2027"
     },
     {
@@ -1046,9 +1046,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 24046134.945489,
-      "liquidity": 1392948.037827,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1403890.604927,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744989,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-stephen-a-smith-win-the-2028-democratic-presidential-nomination-914"
     },
     {
@@ -1064,9 +1064,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 39305534.654775,
-      "liquidity": 1957375.945893,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1968926.527113,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-zohran-mamdani-win-the-2028-democratic-presidential-nomination-445"
     },
     {
@@ -1082,9 +1082,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 27800072.60292,
-      "liquidity": 985119.721928,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 996222.222928,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-jared-polis-win-the-2028-democratic-presidential-nomination-837"
     },
     {
@@ -1100,9 +1100,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 34644466.474544,
-      "liquidity": 2398466.195306,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2418590.644306,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-barack-obama-win-the-2028-democratic-presidential-nomination-265"
     },
     {
@@ -1118,9 +1118,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 44580723.720063,
-      "liquidity": 2894891.738566,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2899926.387566,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-hillary-clinton-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1136,9 +1136,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 45250650.12144,
-      "liquidity": 1140258.848979,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1145186.821979,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-person-a-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1154,9 +1154,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 41689680.988134,
-      "liquidity": 1233033.674633337,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1235680.061973337,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-mrbeast-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1172,9 +1172,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 17932354.050998,
-      "liquidity": 1148072.575051,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1154569.320151,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-chris-murphy-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1190,9 +1190,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 36611113.206129,
-      "liquidity": 2331646.704397,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2334023.252027,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-jasmine-crockett-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1208,9 +1208,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 3354492.493166,
-      "liquidity": 591274.59051,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 599759.85156,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-abigail-spanberger-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1226,9 +1226,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 3087373.855992,
-      "liquidity": 2182137.63119,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2194196.25487,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-josh-stein-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1244,9 +1244,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 1809520.668,
-      "liquidity": 2067561.54552,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2067646.60152,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-mitch-landrieu-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1262,9 +1262,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 1783746.856632,
-      "liquidity": 1103016.760885,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 58939080806,
+      "liquidity": 1105703.180005,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 58925344988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-scott-colom-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1280,9 +1280,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 1517523.963,
-      "liquidity": 748989.5294,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 58939080806,
+      "liquidity": 745253.9575,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 58925344988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-rob-sand-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1298,9 +1298,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 36495840.804649,
-      "liquidity": 1006139.239356,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1008567.413166,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-tulsi-gabbard-win-the-2028-us-presidential-election"
     },
     {
@@ -1316,9 +1316,9 @@
       "underpricedPrice": 0.0015,
       "signal": "STRONG_BUY",
       "volume": 32650848.071711,
-      "liquidity": 472329.053429,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 474693.690079,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-nikki-haley-win-the-2028-us-presidential-election"
     },
     {
@@ -1334,9 +1334,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 45259390.013339,
-      "liquidity": 1878829.470999,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1878794.471589,
+      "updatedAt": "2026-12-25T23:44:05.150656Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-tim-walz-win-the-2028-democratic-presidential-nomination-475"
     },
     {
@@ -1352,9 +1352,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 26641099.115427,
-      "liquidity": 1106420.91035,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1106462.41245,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-john-fetterman-win-the-2028-democratic-presidential-nomination-941"
     },
     {
@@ -1370,9 +1370,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 39176610.819928,
-      "liquidity": 2480665.03314,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2480685.79324,
+      "updatedAt": "2026-12-25T23:44:05.150656Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-liz-cheney-win-the-2028-democratic-presidential-nomination-551"
     },
     {
@@ -1388,9 +1388,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 43086607.200052,
-      "liquidity": 2827370.90406,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2827388.71406,
+      "updatedAt": "2026-12-25T23:38:11.770538Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-phil-murphy-win-the-2028-democratic-presidential-nomination-611"
     },
     {
@@ -1406,9 +1406,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 44361620.482973,
-      "liquidity": 1655343.72558,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1655365.04468,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-lebron-james-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1424,9 +1424,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 44051457.706408,
-      "liquidity": 2086408.7555,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2086429.7795,
+      "updatedAt": "2026-12-25T23:40:05.153028Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-george-clooney-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1442,9 +1442,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 54743187.630503,
-      "liquidity": 2799191.11618,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2799222.37228,
+      "updatedAt": "2026-12-25T23:42:05.243933Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-oprah-winfrey-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1460,9 +1460,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 49508395.046236,
-      "liquidity": 1882123.39631,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1882091.20231,
+      "updatedAt": "2026-12-25T23:34:05.526548Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-andrew-yang-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1478,9 +1478,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 43567543.455417,
-      "liquidity": 1977757.34881,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1977766.67191,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-beto-orourke-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1496,9 +1496,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 43013244.301581,
-      "liquidity": 2781682.78574,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2781651.41986,
+      "updatedAt": "2026-12-25T23:38:11.770538Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-kim-kardashian-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1514,9 +1514,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 9191309.312033,
-      "liquidity": 1973700.13376,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1973682.27076,
+      "updatedAt": "2026-12-25T23:44:05.150656Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-graham-platner-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1532,9 +1532,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 3321729.748166,
-      "liquidity": 906839.73153,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 906832.48163,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-hakeem-jeffries-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1550,9 +1550,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 1272978.736833,
-      "liquidity": 1475323.63879,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1475343.64489,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-adam-schiff-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1568,9 +1568,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 1175430.932999,
-      "liquidity": 1788477.83275,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1788466.40185,
+      "updatedAt": "2026-12-25T23:38:11.770538Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-alex-padilla-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1586,9 +1586,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 1034072.432367,
-      "liquidity": 1146237.92277,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 58939080806,
+      "liquidity": 1146286.58877,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 58925344988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-adam-hamilton-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1604,9 +1604,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 20920.97,
-      "liquidity": 1369809.47893,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 58939080806,
+      "liquidity": 1369861.04093,
+      "updatedAt": "2026-12-25T23:42:05.243933Z",
+      "timeLeft": 58925344988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-hasan-piker-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1622,9 +1622,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 154935.15,
-      "liquidity": 1011372.48246,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 58939080806,
+      "liquidity": 1011328.66958,
+      "updatedAt": "2026-12-25T23:44:05.150656Z",
+      "timeLeft": 58925344988,
       "marketUrl": "https://polymarket.com/event/democratic-presidential-nominee-2028/will-annie-andrews-win-the-2028-democratic-presidential-nomination"
     },
     {
@@ -1640,9 +1640,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 34142767.674451,
-      "liquidity": 991526.07883,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 991521.60827,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-stephen-smith-win-the-2028-us-presidential-election"
     },
     {
@@ -1658,9 +1658,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 44993527.96061,
-      "liquidity": 2323364.00423,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2323520.76533,
+      "updatedAt": "2026-12-25T23:44:05.150656Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-tim-walz-win-the-2028-us-presidential-election"
     },
     {
@@ -1676,9 +1676,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 38639261.158258,
-      "liquidity": 883874.859125,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 883812.264675,
+      "updatedAt": "2026-12-25T23:44:05.150656Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-vivek-ramaswamy-win-the-2028-us-presidential-election"
     },
     {
@@ -1694,9 +1694,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 35476129.592771,
-      "liquidity": 2591691.32121,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2591707.95126,
+      "updatedAt": "2026-12-25T23:44:05.150656Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-greg-abbott-win-the-2028-us-presidential-election"
     },
     {
@@ -1712,9 +1712,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 55214706.554073,
-      "liquidity": 2234821.16945,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2234757.11945,
+      "updatedAt": "2026-12-25T23:38:11.770538Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-lebron-james-win-the-2028-us-presidential-election"
     },
     {
@@ -1730,9 +1730,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 40441943.014931,
-      "liquidity": 2102241.48093,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2102317.77303,
+      "updatedAt": "2026-12-25T23:42:05.243933Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-kim-kardashian-win-the-2028-us-presidential-election"
     },
     {
@@ -1748,9 +1748,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 23315180.968256,
-      "liquidity": 1137729.890805,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1137746.296805,
+      "updatedAt": "2026-12-25T23:42:05.243933Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-zohran-mamdani-win-the-2028-us-presidential-election"
     },
     {
@@ -1766,9 +1766,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 19037364.233769,
-      "liquidity": 2192163.57335,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 2192238.60143,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-eric-trump-win-the-2028-us-presidential-election"
     },
     {
@@ -1784,9 +1784,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 10937339.858663,
-      "liquidity": 762260.36663,
-      "updatedAt": "2026-12-25T19:54:11.316335Z",
-      "timeLeft": 59025480806,
+      "liquidity": 762217.9034,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-pete-hegseth-win-the-2028-us-presidential-election"
     },
     {
@@ -1802,9 +1802,9 @@
       "underpricedPrice": 0.0005,
       "signal": "STRONG_BUY",
       "volume": 3297419.874674,
-      "liquidity": 1660737.86742,
-      "updatedAt": "2026-12-25T19:56:04.930877Z",
-      "timeLeft": 59025480806,
+      "liquidity": 1660744.62224,
+      "updatedAt": "2026-12-25T23:46:05.471991Z",
+      "timeLeft": 59011744988,
       "marketUrl": "https://polymarket.com/event/presidential-election-winner-2028/will-jalen-brunson-win-the-2028-us-presidential-election"
     }
   ]
